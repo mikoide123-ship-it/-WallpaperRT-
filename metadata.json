@@ -1,0 +1,6 @@
+{
+  "name": "VortexWall AI Studio",
+  "description": "Generador de Live Wallpapers animados 2.5D con Director de Arte IA, partículas dinámicas, giroscopio y exportación MP4/Live Wallpaper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
